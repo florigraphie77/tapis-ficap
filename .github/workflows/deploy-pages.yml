@@ -33,6 +33,9 @@ jobs:
         run: npm run build
       - name: Configuration de Pages
         uses: actions/configure-pages@v5
+        with:
+          # Active automatiquement Pages (source « GitHub Actions ») si ce n'est pas déjà fait
+          enablement: true
       - name: Upload de l'artefact
         uses: actions/upload-pages-artifact@v3
         with:
