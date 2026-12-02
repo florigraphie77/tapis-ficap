@@ -300,7 +300,7 @@ export function donneesExemple(): DonneesInstallation {
       {
         id: 'vue-installation',
         nom: 'Installation (vue latérale)',
-        image: '/images/installation.png',
+        image: 'images/installation.png',
         description: "Vue latérale schématique de l'installation FUNBELT : gares d'embarquement et de débarquement, partie courante, couverture FUNVISIO® et poste de commandes.",
         hotspots: [
           hotspot(parReference('EL3'), 8, 58),
@@ -314,7 +314,7 @@ export function donneesExemple(): DonneesInstallation {
       {
         id: 'vue-tapis',
         nom: 'Tapis roulant (vue annotée)',
-        image: '/images/tapis.png',
+        image: 'images/tapis.png',
         description: 'Vue d\u2019ensemble du tapis roulant avec ses principaux organes : motrice, bande, tension, coffret de commande, trottoirs et retour.',
         hotspots: [
           hotspot(parReference('TR12.1'), 30, 50),
@@ -327,7 +327,7 @@ export function donneesExemple(): DonneesInstallation {
       {
         id: 'vue-galerie',
         nom: 'Galerie FUNVISIO® (coupe)',
-        image: '/images/galerie.png',
+        image: 'images/galerie.png',
         description: 'Coupe de la galerie de protection FUNVISIO® : façades d\u2019entrée et de sortie, galerie et retour.',
         hotspots: [
           hotspot(parReference('GA1.1'), 70, 55),
